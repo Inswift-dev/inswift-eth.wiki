@@ -20,7 +20,7 @@
 <img width="1266" height="553" alt="image" src="https://github.com/user-attachments/assets/5d0aba95-6135-4586-96db-5ac2bae31600" />
 <img width="1366" height="798" alt="image" src="https://github.com/user-attachments/assets/342f4511-d23c-4e5c-8102-f3a7eb146123" />
 
-**5、Staet Open Thread Border Router **
+**5.Staet Open Thread Border Router**
 <img width="1150" height="575" alt="image" src="https://github.com/user-attachments/assets/b5cfab9e-097a-4fa8-85e4-f036a23d8870" />
 <img width="1658" height="811" alt="image" src="https://github.com/user-attachments/assets/5686e041-5de7-4385-84f8-160e2799b008" />
 
