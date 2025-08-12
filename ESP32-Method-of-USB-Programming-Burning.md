@@ -1,3 +1,6 @@
+**flash_download_tool Download：**
+https://docs.espressif.com/projects/esp-test-tools/zh_CN/latest/esp32/production_stage/tools/flash_download_tool.html
+
 1. Run the ESP programming/flashing program
 <img width="382" height="266" alt="image" src="https://github.com/user-attachments/assets/2d1f5eeb-35a0-45a5-ada8-b322f45bcf73" />
 
