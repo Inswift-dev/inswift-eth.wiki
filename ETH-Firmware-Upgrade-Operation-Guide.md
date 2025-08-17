@@ -1,5 +1,5 @@
 # Firmware Upgrade Operations for eth-52P/P7 Device
-The eth-52P device includes two application firmwares: the **​​web application firmware**​​ (fs.bin) and the ​​**ESP SoC application firmware​​** (ota.bin), as well as a ​​**full firmware**​​ (full.bin) that combines both.
+The eth-52P/P7 device includes two application firmwares: the **​​web application firmware**​​ (fs.bin) and the ​​**ESP SoC application firmware​​** (ota.bin), as well as a ​​**full firmware**​​ (full.bin) that combines both.
 
 ## ​​1. Full.bin Firmware​​
 **•​​Upgrade Method​​:** Currently, the **full.bin** firmware can only be upgraded via the **flash_download_tool** Downloadtool on a local computer.
@@ -32,3 +32,17 @@ The eth-52P device includes two application firmwares: the **​​web applicati
 
 •Use web-based local upgrades for ota.bin/fs.bin when online services are inaccessible (faster alternative).
 
+## ​​5. Firmware Upgrade Operation Guide​​:
+## 5.​​1 Full.bin Upgrade ​​
+The latest full.bin firmware can be downloaded from the **esp32-ETH-52** directory within the inswift-eth GitHub repository, or from released firmware tags.
+
+**Guide link:** https://github.com/Inswift-dev/inswift-eth/wiki/ESP32-Method-of-USB-Programming-Burning
+
+## 5.​​2 ota.bin Upgrade ​​
+Choose between install latest or show aiavlabel
+
+
+## 5.​​3 Local Upgrade (for ota.bin and fs.bin)​​
+The latest ota.bin and fs.bin firmware can be downloaded from the **esp32-ETH-52** directory within the inswift-eth GitHub repository, or from released firmware tags.
+
+**Guide link:** https://github.com/Inswift-dev/inswift-eth/wiki/eth%E2%80%9052P-and-P7--Local-upgrade
