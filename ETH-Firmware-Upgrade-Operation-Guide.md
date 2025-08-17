@@ -1,4 +1,4 @@
-# Firmware Upgrade Operations for eth-52P Device
+# Firmware Upgrade Operations for eth-52P/P7 Device
 The eth-52P device includes two application firmwares: the **​​web application firmware**​​ (fs.bin) and the ​​**ESP SoC application firmware​​** (ota.bin), as well as a ​​**full firmware**​​ (full.bin) that combines both.
 
 ## ​​1. Full.bin Firmware​​
