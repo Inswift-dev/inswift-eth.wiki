@@ -3,7 +3,7 @@ Provide firmware for inswift-eth-52P and inswift-eth-52P7 ESP32
 
 **fs.bin and ota.bin local upgrade**
 
-1 Find the desired version from the **inswift-eth/esp32-ETH-52** directory or (https://github.com/Inswift-dev/inswift-eth/releases),and download it locally.
+1 Find the desired version from the **inswift-eth/esp32-ETH-52** directory or (https://github.com/Inswift-dev/inswift-eth/releases), and download it locally.
 
 2 Login to device web page, Enter the tools page and select firmware
 
