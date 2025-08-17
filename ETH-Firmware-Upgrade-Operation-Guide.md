@@ -39,9 +39,9 @@ The latest full.bin firmware can be downloaded from the **esp32-ETH-52** directo
 **Guide link:** https://github.com/Inswift-dev/inswift-eth/wiki/ESP32-Method-of-USB-Programming-Burning
 
 ## 5.​​2 ota.bin Upgrade ​​
-Choose between install latest or show aiavlabel
+Choose between install latest or show available
 
-<img width="949" height="535" alt="image" src="https://github.com/user-attachments/assets/0e68101d-62d2-4cb6-8504-2f4a2b24d458" />
+<img width="1182" height="573" alt="image" src="https://github.com/user-attachments/assets/1d9a385b-0f50-4b0d-93b4-ca2f31de3e37" />
 
 
 ### **installlatest:** Will choose the latest released version
