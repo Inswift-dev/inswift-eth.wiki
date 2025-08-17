@@ -1,9 +1,9 @@
 inswift-eth-firmware
-Provide firmware for inswift-eth-52P and inswift-eth-52P7 ESP32 SOC devices
+Provide firmware for inswift-eth-52P and inswift-eth-52P7 ESP32
 
-1.esp32 firmware.bin and ota.bin updated
+1. fs.bin and ota.bin local updated
 
-1.1 Find the desired version from the inswift-eth/esp32-ETH-52 directory,and download it locally.
+1.1 Find the desired version from the inswift-eth/esp32-ETH-52 directory or (https://github.com/Inswift-dev/inswift-eth/releases),and download it locally.
 
 1.2 Login to device web page, Enter the tools page and select firmware
 
