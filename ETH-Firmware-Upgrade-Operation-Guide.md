@@ -44,13 +44,13 @@ Choose between install latest or show aiavlabel
 <img width="949" height="535" alt="image" src="https://github.com/user-attachments/assets/0e68101d-62d2-4cb6-8504-2f4a2b24d458" />
 
 
-**installlatest:** Will choose the latest released version
+### **installlatest:** Will choose the latest released version
 
 <img width="943" height="452" alt="image" src="https://github.com/user-attachments/assets/d648ce6b-c4f6-4230-a646-0e3245df9c44" />
 
 
 
-**show aoavlable:** Display all released OTA firmware and select the version you want to update
+### **show aoavlable:** Display all released OTA firmware and select the version you want to update
 <img width="964" height="495" alt="image" src="https://github.com/user-attachments/assets/a679b92a-0cf6-4ec7-aac3-d8071657e93d" />
 
 <img width="876" height="404" alt="image" src="https://github.com/user-attachments/assets/cf767334-4adf-4019-9d30-5db7bc8ea5a0" />
