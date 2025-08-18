@@ -37,21 +37,7 @@ The latest full.bin firmware can be downloaded from the **esp32-ETH-52** directo
 **Guide link:** https://github.com/Inswift-dev/inswift-eth/wiki/ESP32-Method-of-USB-Programming-Burning
 
 ## 5.​​2 ota.bin Upgrade ​​
-Choose between install latest or show available
-
-<img width="1182" height="573" alt="image" src="https://github.com/user-attachments/assets/1d9a385b-0f50-4b0d-93b4-ca2f31de3e37" />
-
-
-### **installlatest:** Will choose the latest released version
-
-<img width="943" height="452" alt="image" src="https://github.com/user-attachments/assets/d648ce6b-c4f6-4230-a646-0e3245df9c44" />
-
-
-
-### **show aoavlable:** Display all released OTA firmware and select the version you want to update
-<img width="964" height="495" alt="image" src="https://github.com/user-attachments/assets/a679b92a-0cf6-4ec7-aac3-d8071657e93d" />
-
-<img width="876" height="404" alt="image" src="https://github.com/user-attachments/assets/cf767334-4adf-4019-9d30-5db7bc8ea5a0" />
+**Guide link:** https://github.com/Inswift-dev/inswift-eth/wiki/ETH-Web-Online-OTA-Upgrade-(for-ota.bin)%E2%80%8B%E2%80%8B
 
 
 ## 5.​​3 Local Upgrade (for ota.bin and fs.bin)​​
