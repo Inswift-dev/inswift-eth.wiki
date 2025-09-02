@@ -1,0 +1,1 @@
+https://www.zigbee2mqtt.io/guide/adapters/flashing/copy_ieeaddr.html
