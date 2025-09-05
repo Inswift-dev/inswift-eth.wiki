@@ -7,7 +7,7 @@
 
 
 ## 2.Confirm the version of the ZBM-MG24 Zigbee chip
-<span style="color: #FF0000;">Please carefully verify the chip version before updating the corresponding firmware. An incorrect firmware update will cause the device to fail to work properly, and it cannot be restored by re-flashing.</span>
+**Please carefully verify the chip version before updating the corresponding firmware. An incorrect firmware update will cause the device to fail to work properly, and it cannot be restored by re-flashing.**
 
 <img width="749" height="255" alt="image" src="https://github.com/user-attachments/assets/803d909b-baa7-4a32-b5d8-72c828935300" />
 
